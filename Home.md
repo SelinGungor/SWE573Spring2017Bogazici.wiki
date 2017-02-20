@@ -7,7 +7,7 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
 ## Requirements
 
 | ID    | Name               | Definition    |
-| ----- |:-------------------|:-------------:| 
+| ----- |:-------------------|:------------- | 
 | 1     | Build a dating app | Build an application which allows people can find suitable person for them |
 | 1.1   | Get data from people | Get data from people to characterized people |
 | 1.2   | Create user        | Each person should have own profile|   
