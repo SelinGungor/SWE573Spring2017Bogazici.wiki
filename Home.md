@@ -23,4 +23,4 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
 | Question ID | Requirement ID | Question |
 | ----- |:-------------------|:------------- | 
 | 1     | 1 | Which kind of application? Web or Mobile? |
-| 1     | 1.2 | Can user login by twitter? |
+| 2     | 1.2 | Can user login by twitter? |
