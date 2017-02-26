@@ -16,7 +16,17 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
      1.3.1. Users shall follow other users <br />
 
 <ol>
-<li>Bird</li>
+<li>Build an application which allows people can find suitable person for them</li>
+<ol>
+<li>The system shall gather data from people to characterized people.</li>
+<ol>
+<li>The system shall get location data to find people who are in same location.</li>
+<li>The system shall get the language information to find users who speaks in English</li>
+<li>The system shall look for specific word to find users who talks about "loneliness".</li>
+</ol>
+<li>Users shall create their own profile</li>
+<li>Users shall see other user's profiles</li>
+</ol>
 <li>McHale</li>
 <li>Parish</li>
 </ol>
