@@ -5,7 +5,7 @@
 With the use of GoOutWithApp, people can date via telephone or computer or meet in person.
 
 ## Requirements
-<ol>
+<ol type="1">
 <li>Build an application which allows people can find suitable person for them</li>
 <ol>
 <li>The system shall gather data from people to characterized people.</li>
