@@ -26,8 +26,9 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
 </ol>
 <li>Users shall create their own profile</li>
 <li>Users shall see other user's profiles</li>
+<ol>
+<li>Users shall follow other users</li>
 </ol>
-<li>McHale</li>
-<li>Parish</li>
+</ol>
 </ol>
 
