@@ -6,12 +6,12 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
 
 ## Requirements
 
- 1. Build a dating app - Build an application which allows people can find suitable person for them <br />
-   1.1. Get data from people - Get data from people to characterized people<br />
-       1.1.1. Get location data - Find people who are in same location.<br />
-       1.1.2. Get language - Find users who speaks in English<br />
-       1.1.3. Find specific word - Find users who talks about "loneliness". <br />
-   1.2. Create user - Each person should have own profile<br />
-   1.3. Users can see other users - Users can see suitable person on homepage<br />
-       1.3.1. Follow users - People can follow other users <br />
+ 1. Build an application which allows people can find suitable person for them <br />
+   1.1. The system shall gather data from people to characterized people<br />
+       1.1.1. The system shall get location data to find people who are in same location.<br />
+       1.1.2. The system shall get the language information to find users who speaks in English<br />
+       1.1.3. The system shall look for specific word to find users who talks about "loneliness". <br />
+   1.2. Users shall create their own profile<br />
+   1.3. Users shall see other user's profiles<br />
+       1.3.1. Users shall follow other users <br />
 
