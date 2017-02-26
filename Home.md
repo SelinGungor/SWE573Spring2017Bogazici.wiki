@@ -15,10 +15,3 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
    1.3. Users can see other users - Users can see suitable person on homepage<br />
        1.3.1. Follow users - People can follow other users <br />
 
-
-## Requirements Clarification
-
-| Question ID | Requirement ID | Question |
-| ----- |:-------------------|:------------- | 
-| 1     | 1 | Which kind of application? Web or Mobile? |
-| 2     | 1.2 | Can user login by twitter? |
