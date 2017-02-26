@@ -10,7 +10,7 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
 <ol>
 <li>The system shall gather data from people to characterized people.</li>
 <ol>
-<li>The system shall get location data to find people who are in same location.</li>
+<li>The system shall get location data.</li>
 <li>The system shall get the language information to find users who speaks in English</li>
 <li>The system shall look for specific word to find users who talks about "loneliness".</li>
 </ol>
