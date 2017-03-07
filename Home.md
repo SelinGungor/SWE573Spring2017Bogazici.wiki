@@ -21,7 +21,7 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
 </ol>
 </ol>
 <ol>
-Users shall search for hashtags to find people who talked about them before
+Users shall search for people by hashtags  
 </ol>
 </ol>
 
