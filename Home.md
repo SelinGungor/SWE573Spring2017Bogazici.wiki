@@ -20,5 +20,8 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
 <li>Users shall follow other users from Twitter</li>
 </ol>
 </ol>
+<ol>
+Users shall search for hashtags to find people who talked about them before
+</ol>
 </ol>
 
