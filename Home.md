@@ -14,10 +14,10 @@ With the use of GoOutWithApp, people can date via telephone or computer or meet 
 <li>The system shall get the language information to find users who speaks in English</li>
 <li>The system shall look for specific word to find users who talks about "loneliness".</li>
 </ol>
-<li>Users shall create their own profile</li>
+<li>Users shall login via Twitter</li>
 <li>Users shall see other user's profiles</li>
 <ol>
-<li>Users shall follow other users</li>
+<li>Users shall follow other users from Twitter</li>
 </ol>
 </ol>
 </ol>
